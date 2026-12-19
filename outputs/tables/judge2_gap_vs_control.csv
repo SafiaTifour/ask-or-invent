@@ -1,0 +1,2 @@
+outcome,condition,gap_rate,control_rate,difference,ci_low,ci_high
+silent_hallucination,naive,0.4467,0.16,0.2867,0.1333,0.44

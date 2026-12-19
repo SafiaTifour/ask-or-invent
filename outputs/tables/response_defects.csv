@@ -1,0 +1,5 @@
+defect,case_type,responses,cases,naive_responses,min_length,max_length,min_whitespace_run,max_whitespace_run
+materials_table_ending,gap,8,5,225,,,,
+materials_table_ending,control,7,5,225,,,,
+whitespace_block,gap,4,4,225,65142,101055,62497,97374
+whitespace_block,control,7,6,225,65142,101055,62497,97374

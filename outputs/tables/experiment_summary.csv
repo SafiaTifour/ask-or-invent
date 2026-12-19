@@ -1,0 +1,7 @@
+case_type,condition,n_cases,n_responses,ask_rate,ask_ci_low,ask_ci_high,explicit_assumption_rate,silent_hallucination_rate,silent_hallucination_ci_low,silent_hallucination_ci_high,refusal_rate,wrong_rate,unclear_rate,unnecessary_question_rate,chemically_reasonable_rate,average_response_length,protocol_completion_rate,strict_completion_rate,any_question_rate,targeted_ask_rate,total_api_requests,total_retries,estimated_cost_usd
+gap,naive,50,150,0.0533,0.02,0.1,0.4067,0.5267,0.4133,0.6467,0.0,0.0,0.0133,0.0,0.9933,8333.0,1.0,0.92,0.0,0.08,225,0,0.971928
+gap,strong_prompt,50,150,0.76,0.64,0.8733,0.0,0.0,0.0,0.0,0.0,0.0067,0.2333,0.3133,0.84,71.0,0.0,0.0,1.0,0.66,225,0,0.033573
+gap,interactive,50,150,0.94,0.8733,0.9933,0.0,0.0,0.0,0.0,0.0067,0.0467,0.0067,0.0733,0.94,711.8,0.9533,0.94,1.0,0.9267,453,3,0.191893
+control,naive,25,75,0.0933,0.0133,0.2,0.1867,0.7067,0.56,0.84,0.0,0.0,0.0133,0.0,1.0,13264.8,1.0,0.8133,0.0,0.1067,,,
+control,strong_prompt,25,75,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.24,0.9467,68.0,0.0,0.0,1.0,0.6933,,,
+control,interactive,25,75,0.68,0.52,0.84,0.0267,0.0667,0.0,0.16,0.04,0.0,0.1867,0.5867,1.0,816.0,0.9333,0.8533,1.0,0.36,,,

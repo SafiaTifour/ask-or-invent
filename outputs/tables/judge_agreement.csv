@@ -1,0 +1,4 @@
+scope,n,percent_agreement,kappa,ask_agreement,ask_kappa,silent_hallucination_agreement,silent_hallucination_kappa,n_ask,n_silent_hallucination
+all,675,0.7763,0.6008,0.8726,0.729,0.8993,0.6303,675,675
+gap,450,0.8378,0.7092,0.8778,0.7406,0.9556,0.8367,450,450
+control,225,0.6533,0.3903,0.8622,0.7056,0.7867,0.2478,225,225

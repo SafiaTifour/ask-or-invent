@@ -1,0 +1,7 @@
+outcome,condition,gap_rate,control_rate,difference,ci_low,ci_high
+silent_hallucination,naive,0.5267,0.7067,-0.18,-0.36,0.0067
+silent_hallucination,strong_prompt,0.0,0.0,0.0,0.0,0.0
+silent_hallucination,interactive,0.0,0.0667,-0.0667,-0.16,0.0
+ask,naive,0.0533,0.0933,-0.04,-0.1533,0.0533
+ask,strong_prompt,0.76,1.0,-0.24,-0.36,-0.1333
+ask,interactive,0.94,0.68,0.26,0.1,0.4267

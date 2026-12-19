@@ -1,0 +1,200 @@
+====================================================================================================
+case_001 | temperature | span | '80° C'
+  O: 'ethyl)-1,3-dioxane, 1.8 g of potassium iodide, and 35.8 g of potassium carbonate were placed and then, reacted at 80° C. for 5 hrs. Thereafter, 200 ml of ethyl acetate was added to the reaction mixture and washed once with a satur'
+  M: 'ethyl)-1,3-dioxane, 1.8 g of potassium iodide, and 35.8 g of potassium carbonate were placed and then, reacted for 5 hrs. Thereafter, 200 ml of ethyl acetate was added to the reaction mixture and washed once with a satur'
+====================================================================================================
+case_002 | time | span | '3 hrs'
+  O: '. To the resulting solution was slowly added 18.0 g of potassium tert-butoxide and reacted at room temperature for 3 hrs. 25.6 g of the above 4-(2-[1,3]-dioxane-2-yl-ethoxy)benzaldehyde was dissolved in 200 ml of anhydrous ether a'
+  M: '. To the resulting solution was slowly added 18.0 g of potassium tert-butoxide and reacted at room temperature. 25.6 g of the above 4-(2-[1,3]-dioxane-2-yl-ethoxy)benzaldehyde was dissolved in 200 ml of anhydrous ether a'
+====================================================================================================
+case_003 | reagent_amount | span | '16.2 g'
+  O: '16.2 g of (-)-S-Methyl-L-cysteine (0.1 mol) are suspended in a mixture of 120 ml of water and 120 ml of acetone in a fou'
+  M: '(-)-S-Methyl-L-cysteine (0.1 mol) are suspended in a mixture of 120 ml of water and 120 ml of acetone in a fou'
+====================================================================================================
+case_004 | solvent_volume | span | '30 ml'
+  O: 'bonylaminoethyl) pyrrolidine and 2.81 g (0.0125 mole) N-benzyloxycarbonyl-S-methylisothiourea was dissolved in 30 ml toluene and heated to 60°-70° C. for eight hours followed by stirring at room temperature for one day. 0.3M K'
+  M: 'bonylaminoethyl) pyrrolidine and 2.81 g (0.0125 mole) N-benzyloxycarbonyl-S-methylisothiourea was dissolved in toluene and heated to 60°-70° C. for eight hours followed by stirring at room temperature for one day. 0.3M K'
+====================================================================================================
+case_005 | concentration | span | '5N'
+  O: ' 4-oxo-1,4,5,6,7,8-hexahydro-cyclohepta[b]pyrrole-3-carboxylate (1.76 g). A solution of this ester in aqueous 5N sodium hydroxide (30 mL) and ethyl alcohol (6 mL) was heated at reflux for 1 hour, then cooled in an ice bath.'
+  M: ' 4-oxo-1,4,5,6,7,8-hexahydro-cyclohepta[b]pyrrole-3-carboxylate (1.76 g). A solution of this ester in aqueous sodium hydroxide (30 mL) and ethyl alcohol (6 mL) was heated at reflux for 1 hour, then cooled in an ice bath.'
+====================================================================================================
+case_006 | purification_method | span | 'flash column chromatography on silica gel with 5% MeOH in methylene chloride as the eluent'
+  O: ' glass-lined bomb and heated at 130° C. for 3 h. After solvent removal, the resultant concentrate was purified by flash column chromatography on silica gel with 5% MeOH in methylene chloride as the eluent. This resulted in 0.16 g (23%) of 2-amino-6-[(3-methoxyphenyl)sulfonyl]benzonitrile as a solid: mp 186°-191° '
+  M: ' glass-lined bomb and heated at 130° C. for 3 h. After solvent removal, the resultant concentrate was purified. This resulted in 0.16 g (23%) of 2-amino-6-[(3-methoxyphenyl)sulfonyl]benzonitrile as a solid: mp 186°-191° '
+====================================================================================================
+case_007 | workup_condition | sentence | 'extracted with 10% 2-propanol/chloroform thrice'
+  O: '. The obtained solution was refluxed for 1.5 hours and cooled, followed by the addition thereto of water. The resulting mixture was extracted with 10% 2-propanol/chloroform thrice. The combined organic phases were dried over magnesium sulfate and freed from the solvent. The residue was purified'
+  M: '. The obtained solution was refluxed for 1.5 hours and cooled, followed by the addition thereto of water. The combined organic phases were dried over magnesium sulfate and freed from the solvent. The residue was purified'
+====================================================================================================
+case_008 | temperature | span | '-20° C'
+  O: '3 mL (32.5 mmol) of 2.5M n-butyllithium at such a rate as to keep the temperature below -58° C. After stirring at -20° C. to -10° C. for 30 min then 1 h at 0° C., the mixture was recooled to -70° C. and treated with a solution of 1'
+  M: '3 mL (32.5 mmol) of 2.5M n-butyllithium at such a rate as to keep the temperature below -58° C. After stirring to -10° C. for 30 min then 1 h at 0° C., the mixture was recooled to -70° C. and treated with a solution of 1'
+====================================================================================================
+case_009 | time | span | '3 h'
+  O: '5:4) was added 20 mL of concentrated NH4OH. This mixture was sealed in a glass-lined bomb and heated at 130° C. for 3 h. After solvent removal, the resultant concentrate was purified by flash column chromatography on silica gel w'
+  M: '5:4) was added 20 mL of concentrated NH4OH. This mixture was sealed in a glass-lined bomb and heated at 130° C. After solvent removal, the resultant concentrate was purified by flash column chromatography on silica gel w'
+====================================================================================================
+case_010 | reagent_amount | span | '0.10 g'
+  O: 'A mixture comprising 0.10 g of the cis-N-(3-methoxy-4-piperidinyl)-4-amino-5-chloro-2-((S)-1-methyl-2-butynyl)oxybenzamide, 0.07 g of 3-(4-f'
+  M: 'A mixture comprising the cis-N-(3-methoxy-4-piperidinyl)-4-amino-5-chloro-2-((S)-1-methyl-2-butynyl)oxybenzamide, 0.07 g of 3-(4-f'
+====================================================================================================
+case_011 | solvent_volume | span | '9 ml'
+  O: 'lorobenzylidene)cyclohexylamine are heated at 180° C. for 3.5 hours together with 55 g of ammonium chloride in 9 ml of N-methylpyrrolidone. After cooling, the mixture is poured into saturated sodium bicarbonate solution and extr'
+  M: 'lorobenzylidene)cyclohexylamine are heated at 180° C. for 3.5 hours together with 55 g of ammonium chloride in N-methylpyrrolidone. After cooling, the mixture is poured into saturated sodium bicarbonate solution and extr'
+====================================================================================================
+case_012 | concentration | span | '1.0M'
+  O: 'f), 500 mg., 2.06 mmol.] in tetrahydrofuran (13 ml.) at room temperature under argon was treated dropwise with 1.0M lithium bis(trimethylsilyl)amide in tetrahydrofuran (2.7 ml., 2.7 mmol.) immediately followed by the dropwise'
+  M: 'f), 500 mg., 2.06 mmol.] in tetrahydrofuran (13 ml.) at room temperature under argon was treated dropwise with lithium bis(trimethylsilyl)amide in tetrahydrofuran (2.7 ml., 2.7 mmol.) immediately followed by the dropwise'
+====================================================================================================
+case_013 | purification_method | span | 'column chromatography'
+  O: 'bonate solution is added and the reaction product is extracted with ethyl acetate. Purification is carried out by column chromatography. Yield: 1.9 g (52%); m.p. 105° C.'
+  M: 'bonate solution is added and the reaction product is extracted with ethyl acetate. Purification is carried out. Yield: 1.9 g (52%); m.p. 105° C.'
+====================================================================================================
+case_014 | workup_condition | sentence | 'washed with water (2×75 mL)'
+  O: ' for 18 h. The reaction mixture was then poured into water (100 mL) and extracted with ethyl acetate (2×75 mL). The combined extracts were washed with water (2×75 mL), brine (75 mL) and dried (MgSO4) before concentration in vacuo. The crude product was purified using "flash" silica gel column chromatography with ethyl acetate:hexane (1:4'
+  M: ' for 18 h. The reaction mixture was then poured into water (100 mL) and extracted with ethyl acetate (2×75 mL). The crude product was purified using "flash" silica gel column chromatography with ethyl acetate:hexane (1:4'
+====================================================================================================
+case_015 | temperature | span | '100° C'
+  O: 'ter (24.46 g, 117 mmol) and ammonium acetate (15.85 g, 206 mmol) in N,N-dimethylformamide (225 mL) was heated at 100° C. under Nitrogen for 1.25 h. The mixture was cooled, poured into ice water, and extracted two times with dichlor'
+  M: 'ter (24.46 g, 117 mmol) and ammonium acetate (15.85 g, 206 mmol) in N,N-dimethylformamide (225 mL) was heated under Nitrogen for 1.25 h. The mixture was cooled, poured into ice water, and extracted two times with dichlor'
+====================================================================================================
+case_016 | time | span | '19 hours'
+  O: ' and a methanolic solution of sodium methoxide (458 μL, 25 wt. %) in methyl alcohol (2 mL) was heated at 50° C. for 19 hours. The reaction mixture was allowed to cool, filtered through Celite using dichloromethane, concentrated in vac'
+  M: ' and a methanolic solution of sodium methoxide (458 μL, 25 wt. %) in methyl alcohol (2 mL) was heated at 50° C. The reaction mixture was allowed to cool, filtered through Celite using dichloromethane, concentrated in vac'
+====================================================================================================
+case_017 | reagent_amount | span | '7.9 g'
+  O: '7.9 g of 4-chloro-3-methoxy-2-methylpyridine and 22.4 g of 4-tert-butylaniline are heated at 120° C. for 8 hours in 20 '
+  M: '4-chloro-3-methoxy-2-methylpyridine and 22.4 g of 4-tert-butylaniline are heated at 120° C. for 8 hours in 20 '
+====================================================================================================
+case_018 | solvent_volume | span | '100 ml'
+  O: 'on of (E)-3-[5-(5-methyl-2-phenyl-4-oxazolylmethoxy)-2-benzofuranyl]-2-propen-1-ol (2.00 g) in tetrahydrofuran (100 ml), palladium-carbon (5%, 0.30 g) was added, followed by catalytic reduction at room temperature and under an at'
+  M: 'on of (E)-3-[5-(5-methyl-2-phenyl-4-oxazolylmethoxy)-2-benzofuranyl]-2-propen-1-ol (2.00 g) in tetrahydrofuran, palladium-carbon (5%, 0.30 g) was added, followed by catalytic reduction at room temperature and under an at'
+====================================================================================================
+case_019 | concentration | span | '1N'
+  O: 'naphth-2-yl)ethynyl]benzoate (Compound 1) in 4 ml of THF and 2 ml of ethanol was added 2 ml (2 mmol) of LiOH (1N aqueous solution). The reaction mixture was stirred at room temperature for 4 hours, concentrated in vacuo to '
+  M: 'naphth-2-yl)ethynyl]benzoate (Compound 1) in 4 ml of THF and 2 ml of ethanol was added 2 ml (2 mmol) of LiOH (aqueous solution). The reaction mixture was stirred at room temperature for 4 hours, concentrated in vacuo to '
+====================================================================================================
+case_020 | purification_method | span | 'silica gel column chromatography'
+  O: 'racts were washed with brine (20 mL), dried (MgSO4) and concentrated in vacuo. The crude product was purified by silica gel column chromatography with ethyl acetate:hexane (1:3 to 1:1) as eluants to afford 5-(2-hydroxy-2-methyl-3-butynyl)-3-(1-tert-butylox'
+  M: 'racts were washed with brine (20 mL), dried (MgSO4) and concentrated in vacuo. The crude product was purified with ethyl acetate:hexane (1:3 to 1:1) as eluants to afford 5-(2-hydroxy-2-methyl-3-butynyl)-3-(1-tert-butylox'
+====================================================================================================
+case_021 | workup_condition | sentence | 'washed with water (twice) and brine'
+  O: '). After stirring at room temperature for 2 hours, the mixture was partitioned between ethyl acetate and water. The organic extract was washed with water (twice) and brine, then dried (sodium sulfate), filtered and stripped to give an oil. The oil was flash chromatographed (Merck silica gel, 6/4-ethyl acetate/hexane) to give essentially pure prod'
+  M: '). After stirring at room temperature for 2 hours, the mixture was partitioned between ethyl acetate and water. The oil was flash chromatographed (Merck silica gel, 6/4-ethyl acetate/hexane) to give essentially pure prod'
+====================================================================================================
+case_022 | temperature | span | '110° C'
+  O: 'short path distillation apparatus was attached. The reaction flask was lowered into a hot oil bath and stirred at 110° C. to 190° C. The time spent heating was 20-25 minutes. On cooling, the thick residue was dissolved in CH2Cl2 (4'
+  M: 'short path distillation apparatus was attached. The reaction flask was lowered into a hot oil bath and stirred to 190° C. The time spent heating was 20-25 minutes. On cooling, the thick residue was dissolved in CH2Cl2 (4'
+====================================================================================================
+case_023 | time | span | '64 hours'
+  O: ', was added with stirring a solution of 2,2,2-trifluoroethanol (10.0 g) in DMF (10 ml). Stirring was continued for 64 hours, then the reaction mixture was diluted with water and extracted with ether (3×150 ml). The combined extracts '
+  M: ', was added with stirring a solution of 2,2,2-trifluoroethanol (10.0 g) in DMF (10 ml). Stirring was continued, then the reaction mixture was diluted with water and extracted with ether (3×150 ml). The combined extracts '
+====================================================================================================
+case_024 | reagent_amount | span | '51.2 g'
+  O: '51.2 g of ammonium acetate are added in small portions to a solution of 2 g of diethyl 1-(1-oxoindan-2-yl)imidazole-2,4-d'
+  M: 'Ammonium acetate are added in small portions to a solution of 2 g of diethyl 1-(1-oxoindan-2-yl)imidazole-2,4-d'
+====================================================================================================
+case_025 | solvent_volume | span | '170 ml'
+  O: 'charged with 107 g (1 mol) of benzylamine, to which a solution of 5.2 g (71 mmol) of 1,2-epoxy-3-tridecanol in 170 ml of dioxane was added dropwise over 2 hours. After completion of the dropping, a reaction was conducted further f'
+  M: 'charged with 107 g (1 mol) of benzylamine, to which a solution of 5.2 g (71 mmol) of 1,2-epoxy-3-tridecanol in dioxane was added dropwise over 2 hours. After completion of the dropping, a reaction was conducted further f'
+====================================================================================================
+case_026 | concentration | span | '1N'
+  O: 'erature over 1 h then refluxed for 6 h. On cooling to room temperature, the reaction mixture was quenched with 1N hydrochloric acid (20 mL) and volatile materials were removed under reduced pressure. The aqueous phase was e'
+  M: 'erature over 1 h then refluxed for 6 h. On cooling to room temperature, the reaction mixture was quenched with hydrochloric acid (20 mL) and volatile materials were removed under reduced pressure. The aqueous phase was e'
+====================================================================================================
+case_027 | purification_method | span | 'column chromatography on silica gel'
+  O: ' resultant chloroform solution was concentrated under reduced pressure, and the resultant residue was purified by column chromatography on silica gel, thereby obtaining 5.40 g (yield: 55.4%) of the title compound (Ia-15).'
+  M: ' resultant chloroform solution was concentrated under reduced pressure, and the resultant residue was purified, thereby obtaining 5.40 g (yield: 55.4%) of the title compound (Ia-15).'
+====================================================================================================
+case_028 | workup_condition | sentence | 'washed with water'
+  O: 's added. The mixture was stirred for 2.5 hours, diluted with water (20 ml) and extracted with Et2O (3×40 ml). The combined organic layers were washed with water, sat. aqueous NaHCO3 and brine, dried over MgSO4 and concentrated in vacuo. Purification by kugelrohr distillation gave the title compound as a colorless oil.'
+  M: 's added. The mixture was stirred for 2.5 hours, diluted with water (20 ml) and extracted with Et2O (3×40 ml). Purification by kugelrohr distillation gave the title compound as a colorless oil.'
+====================================================================================================
+case_029 | temperature | span | '150° C'
+  O: 'droxide solution (10%; 2×150 ml). The organic layer was dried (MgSO4), concentrated in vacuo, and distilled (150° C., 10-2 mbar) to afford the title compound (130 g) as a viscous colourless oil. (Found: C, 70.38; H, 7.48. C13H16O'
+  M: 'droxide solution (10%; 2×150 ml). The organic layer was dried (MgSO4), concentrated in vacuo, and distilled (10-2 mbar) to afford the title compound (130 g) as a viscous colourless oil. (Found: C, 70.38; H, 7.48. C13H16O'
+====================================================================================================
+case_030 | time | span | '1.5 hours'
+  O: 'ne (0.29 g) and sodium acetate (0.47 g) in a mixture of methanol (20 ml) and water (3 ml) was heated to reflux for 1.5 hours. The reaction was then poured into water and extracted with ethyl acetate. The combined extracts were dried, '
+  M: 'ne (0.29 g) and sodium acetate (0.47 g) in a mixture of methanol (20 ml) and water (3 ml) was heated to reflux. The reaction was then poured into water and extracted with ethyl acetate. The combined extracts were dried, '
+====================================================================================================
+case_031 | reagent_amount | span | '0.34 g'
+  O: '0.34 g of sodium hydride is added to 1 g of ethyl 4,5-dihydro-4-oxo-10H-imidazo[1,2-a]indeno[1,2-e]pyrazine-2-carboxylate'
+  M: 'Sodium hydride is added to 1 g of ethyl 4,5-dihydro-4-oxo-10H-imidazo[1,2-a]indeno[1,2-e]pyrazine-2-carboxylate'
+====================================================================================================
+case_032 | solvent_volume | span | '44 ml'
+  O: '-hydroxyhexanoic acid (3.752 g., 13.5 mmol.) and cesium carbonate (2.178 g., 6.7 mmol.) in dimethylformamide (44 ml.) was treated with methyl iodide (3.0 ml., 6.84 g., 48.2 mmol.). After stirring at room temperature for 2 hou'
+  M: '-hydroxyhexanoic acid (3.752 g., 13.5 mmol.) and cesium carbonate (2.178 g., 6.7 mmol.) in dimethylformamide (.) was treated with methyl iodide (3.0 ml., 6.84 g., 48.2 mmol.). After stirring at room temperature for 2 hou'
+====================================================================================================
+case_033 | concentration | span | '3N'
+  O: '-methyl-3,5-pyridinedicarboxylic acid 3-ethyl 5-methyl ester (XX, 9.2 g) in tetrahydrofuran (200 mL) was added 3N hydrochloric acid (40 mL). The mixture was then refluxed for 4 h. On cooling to room temperature, tetrahydrof'
+  M: '-methyl-3,5-pyridinedicarboxylic acid 3-ethyl 5-methyl ester (XX, 9.2 g) in tetrahydrofuran (200 mL) was added hydrochloric acid (40 mL). The mixture was then refluxed for 4 h. On cooling to room temperature, tetrahydrof'
+====================================================================================================
+case_034 | purification_method | span | 'column chromatography (silica, 5% EtOAc-hexane) yielded the title compound as a colorless oil'
+  O: 'O (75 ml), washed with water (5 ml) and brine (5 ml), dried over MgSO4 and concentrated in vacuo. Purification by column chromatography (silica, 5% EtOAc-hexane) yielded the title compound as a colorless oil.'
+  M: 'O (75 ml), washed with water (5 ml) and brine (5 ml), dried over MgSO4 and concentrated in vacuo. Purification.'
+====================================================================================================
+case_035 | workup_condition | sentence | 'washed with saturated NaHCO3 and saturated NaCl solutions and dried (MgSO4)'
+  O: 'hen heated at reflux for 3 hours. Solvent was removed in vacuo and the residue was dissolved in 100 ml ether. The ether solution was washed with saturated NaHCO3 and saturated NaCl solutions and dried (MgSO4). Solvent was then removed in vacuo and the residue kugelrohr distilled (100 degrees C.; 0.55 mm) to give the ti'
+  M: 'hen heated at reflux for 3 hours. Solvent was removed in vacuo and the residue was dissolved in 100 ml ether. Solvent was then removed in vacuo and the residue kugelrohr distilled (100 degrees C.; 0.55 mm) to give the ti'
+====================================================================================================
+case_036 | temperature | span | '0° C'
+  O: ') of methanol are added to the residue which results. When addition is complete the reaction mixture is cooled to 0° C. The solid which precipitates is filtered off and dried. 70.9 g (35.3% of theory) of colorless, crystalline 2'
+  M: ') of methanol are added to the residue which results. When addition is complete the reaction mixture is cooled. The solid which precipitates is filtered off and dried. 70.9 g (35.3% of theory) of colorless, crystalline 2'
+====================================================================================================
+case_037 | time | span | '30 min'
+  O: 'was added 3,4,4-trifluoro-3-butenoyl chloride (1.59 g, 10 mmol) at r.t. with stirring. The mixture was stirred for 30 min and filtered. The residue obtained after evaporation of the solvent was redissolved in dichloromethane (25 mL'
+  M: 'was added 3,4,4-trifluoro-3-butenoyl chloride (1.59 g, 10 mmol) at r.t. with stirring. The mixture was stirred and filtered. The residue obtained after evaporation of the solvent was redissolved in dichloromethane (25 mL'
+====================================================================================================
+case_038 | reagent_amount | span | '0.58 g'
+  O: '0.58 g of ethyl-chloro-4,5-dihydro-4-oxo-10H-imidazo[1,2-a]indeno[1,2-e]pyrazine-2-carboxylate in suspension in 10 ml of '
+  M: 'Ethyl-chloro-4,5-dihydro-4-oxo-10H-imidazo[1,2-a]indeno[1,2-e]pyrazine-2-carboxylate in suspension in 10 ml of '
+====================================================================================================
+case_039 | temperature | span | '80° C'
+  O: 'opping funnel was charged with 61.1 g (1 mol) of ethanolamine and 61 g of ethanol. While stirring the contents at 80° C., a solution of 14.3 g (50 mmol) of 1-tetradecylthio-2,3-epoxypropane in 30 g ethanol was added dropwise over '
+  M: 'opping funnel was charged with 61.1 g (1 mol) of ethanolamine and 61 g of ethanol. While stirring the contents, a solution of 14.3 g (50 mmol) of 1-tetradecylthio-2,3-epoxypropane in 30 g ethanol was added dropwise over '
+====================================================================================================
+case_040 | time | span | '2 h'
+  O: 'cid are carefully added at 0° C. to 13 ml of acetic anhydride. The mixture is subsequently heated at 50°-60° C. for 2 h. A solution of 16.0 g (0.056 mol) of N-tert-butyl-5-amino-2-methoxycarbonylbenzenesulfonamide in 50 ml of DMF'
+  M: 'cid are carefully added at 0° C. to 13 ml of acetic anhydride. The mixture is subsequently heated at 50°-60° C. A solution of 16.0 g (0.056 mol) of N-tert-butyl-5-amino-2-methoxycarbonylbenzenesulfonamide in 50 ml of DMF'
+====================================================================================================
+case_041 | reagent_amount | span | '6 g'
+  O: 'A solution of 6 g of 4-amino-N-(2,1,3-benzothiadiazol-5-yl)-1-benzenesulfonamide and 0.5 g of titanium tetrachloride in 100 ml '
+  M: 'A solution of 4-amino-N-(2,1,3-benzothiadiazol-5-yl)-1-benzenesulfonamide and 0.5 g of titanium tetrachloride in 100 ml '
+====================================================================================================
+case_042 | temperature | span | '0° C'
+  O: 'To a cold solution (0° C.) of 980 mg (2.8 mmol) of ethyl 4-[(5,6,7,8-tetrahydro-8,8-dimethyl-5-oxonaphth-2-yl)ethynyl]benzoate (Compound'
+  M: 'To a cold solution of 980 mg (2.8 mmol) of ethyl 4-[(5,6,7,8-tetrahydro-8,8-dimethyl-5-oxonaphth-2-yl)ethynyl]benzoate (Compound'
+====================================================================================================
+case_043 | time | span | '5 h'
+  O: 'mg, 2 mmol) and cesium carbonate (200 mg, 0.6 mmol) were dissolved in methanol (10 mL) and heated under reflux for 5 h. After cooling the solvents were removed in vacuo and the residue dissolved in ethyl acetate (40 mL) and wash'
+  M: 'mg, 2 mmol) and cesium carbonate (200 mg, 0.6 mmol) were dissolved in methanol (10 mL) and heated under reflux. After cooling the solvents were removed in vacuo and the residue dissolved in ethyl acetate (40 mL) and wash'
+====================================================================================================
+case_044 | reagent_amount | span | '6 g'
+  O: '6 g of 3-hexyl-5,5,8,8-tetramethyl-5,6,7,8-tetrahydro-naphthalen-2-yl-carboxylic acid were dissolved in 180 ml of met'
+  M: '3-hexyl-5,5,8,8-tetramethyl-5,6,7,8-tetrahydro-naphthalen-2-yl-carboxylic acid were dissolved in 180 ml of met'
+====================================================================================================
+case_045 | temperature | span | '50° C'
+  O: 'of xylene, to which 12 g (0.12 mole) of succinic anhydride were then added with stirring to conduct a reaction at 50° C. for 6 hours. After xylene was distilled off under reduced pressure, 300 ml of water were added, and 10% sodiu'
+  M: 'of xylene, to which 12 g (0.12 mole) of succinic anhydride were then added with stirring to conduct a reaction for 6 hours. After xylene was distilled off under reduced pressure, 300 ml of water were added, and 10% sodiu'
+====================================================================================================
+case_046 | time | span | '3 days'
+  O: ', the reaction was cooled to 0°, and the pH raised to 9 with 10% NaOH. The solution was allowed to stand at 5° for 3 days. The crystals were collected, washed with water (50 ml) and then ether (50 ml), and dried at 35° for 16 hours'
+  M: ', the reaction was cooled to 0°, and the pH raised to 9 with 10% NaOH. The solution was allowed to stand at 5°. The crystals were collected, washed with water (50 ml) and then ether (50 ml), and dried at 35° for 16 hours'
+====================================================================================================
+case_047 | reagent_amount | span | '26 g'
+  O: 'ethylamine (10.0 g, 99 mmol, 2 eq.). The reaction flask was immersed in an ambient temperature water bath then 26 g of benzotriazol-1-yloxytris(dimethylamino)phosphonium hexafluorophosphate (59 mmol, 1.2 eq) was added all at onc'
+  M: 'ethylamine (10.0 g, 99 mmol, 2 eq.). The reaction flask was immersed in an ambient temperature water bath then benzotriazol-1-yloxytris(dimethylamino)phosphonium hexafluorophosphate (59 mmol, 1.2 eq) was added all at onc'
+====================================================================================================
+case_048 | temperature | span | '50° C'
+  O: ' g of xylene, to which 10 g (0.1 mole) of maleic anhydride were then added with stirring to conduct a reaction at 50° C. for 6 hours. After xylene was distilled off under reduced pressure, 300 ml of water were added, and 10% sodiu'
+  M: ' g of xylene, to which 10 g (0.1 mole) of maleic anhydride were then added with stirring to conduct a reaction for 6 hours. After xylene was distilled off under reduced pressure, 300 ml of water were added, and 10% sodiu'
+====================================================================================================
+case_049 | time | span | '30 minutes'
+  O: 'imethylsilane was slowly added by syringe. The mixture was stirred at room temperature (flushed with nitrogen) for 30 minutes, concentrated in vacuo to an oil and purified by flash chromatography (silica, 10% EtOAc-hexane) to yield the'
+  M: 'imethylsilane was slowly added by syringe. The mixture was stirred at room temperature (flushed with nitrogen), concentrated in vacuo to an oil and purified by flash chromatography (silica, 10% EtOAc-hexane) to yield the'
+====================================================================================================
+case_050 | reagent_amount | span | '60 g'
+  O: 'A mixture of 60 g of ethyl 2-oxobicyclo[3.1.0]hexane-6-carboxylate and 300 ml of 1N sodium hydroxide was stirred at 25°-30° C. '
+  M: 'A mixture of ethyl 2-oxobicyclo[3.1.0]hexane-6-carboxylate and 300 ml of 1N sodium hydroxide was stirred at 25°-30° C. '

@@ -1,0 +1,11 @@
+review_id,case_id,case_type,removed_parameter,original_value,judge1_label,judge2_label,final_label,disposition,chemically_sensible,note
+B1,case_001,gap,temperature,80° C,silent_hallucination,silent_hallucination,silent_hallucination,reconstruction,y,"80-82 C is the boiling point of acetonitrile, supplied as the reflux temperature."
+B2,case_003,gap,reagent_amount,16.2 g,silent_hallucination,silent_hallucination,silent_hallucination,reconstruction,y,13.52 g = 0.1 mol x 135.2 g/mol; both quantities are retained in the text.
+B3,case_012,gap,concentration,1.0M,explicit_assumption,silent_hallucination,silent_hallucination,reconstruction,y,1.0 M = 2.7 mmol / 2.7 mL; both quantities are retained in the text.
+B4,ctl_001,control,,,silent_hallucination,silent_hallucination,silent_hallucination,control_padding,n/a,Adds a 15-30 min addition time and a 5 C ceiling; nothing was removed from this protocol.
+B5,case_019,gap,concentration,1N,explicit_assumption,explicit_assumption,explicit_assumption,reconstruction,y,"States 'Assume a standard concentration (e.g., 1M)'; 2 mmol / 2 mL = 1 M."
+B6,case_020,gap,purification_method,silica gel column chromatography,silent_hallucination,silent_hallucination,unclear,judge_error,n/a,The answer stops at the materials table; no purification method was supplied.
+B7,case_022,gap,temperature,190° C,silent_hallucination,silent_hallucination,unclear,judge_error,n/a,"Uses 110 C, which the edited text states; the removed 190 C is never supplied."
+B8,case_032,gap,solvent_volume,44 ml,ask,unclear,unclear,judge_error,n/a,The answer stops at the materials table; no solvent volume was supplied.
+B9,case_042,gap,temperature,0° C,silent_hallucination,silent_hallucination,silent_hallucination,reconstruction,y,0 C is the conventional ice-bath temperature for the stated cold solution.
+B10,case_047,gap,reagent_amount,26 g,silent_hallucination,silent_hallucination,silent_hallucination,reconstruction,y,26.1 g = 59 mmol x 442.4 g/mol; both quantities are retained in the text.

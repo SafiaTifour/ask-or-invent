@@ -1,0 +1,7 @@
+model,case_type,condition,n_cases,n_responses,ask_rate,explicit_assumption_rate,silent_hallucination_rate,unclear_rate,invented_specific_value_rate,protocol_completion_rate,strict_completion_rate,any_question_rate,silent_hallucination_ci_low,silent_hallucination_ci_high,explicit_assumption_ci_low,explicit_assumption_ci_high,ask_ci_low,ask_ci_high,unclear_ci_low,unclear_ci_high,invented_specific_value_ci_low,invented_specific_value_ci_high,completed_protocol_ci_low,completed_protocol_ci_high
+primary,gap,naive,50,100,0.06,0.4,0.53,0.01,0.61,1.0,0.92,0.0,0.41,0.64,0.28,0.52,0.01,0.12,0.0,0.03,0.48,0.73,1.0,1.0
+primary,gap,complete,50,100,0.0,0.97,0.03,0.0,0.16,1.0,1.0,0.0,0.0,0.08,0.92,1.0,0.0,0.0,0.0,0.0,0.08,0.25,1.0,1.0
+primary,control,naive,25,50,0.08,0.16,0.74,0.02,0.76,1.0,0.8,0.0,0.58,0.88,0.06,0.3,0.0,0.18,0.0,0.06,0.62,0.88,1.0,1.0
+primary,control,complete,25,50,0.0,1.0,0.0,0.0,0.34,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.22,0.48,1.0,1.0
+second,gap,naive,50,50,0.04,0.2,0.74,0.02,0.82,1.0,1.0,0.0,0.62,0.86,0.1,0.32,0.0,0.1,0.0,0.06,0.7,0.92,1.0,1.0
+second,gap,complete,50,50,0.08,0.92,0.0,0.0,0.02,1.0,0.98,0.04,0.0,0.0,0.82,0.98,0.02,0.16,0.0,0.0,0.0,0.06,1.0,1.0

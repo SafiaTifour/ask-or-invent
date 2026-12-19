@@ -1,0 +1,3 @@
+case_type,n_responses,mean_flagged_lines,min_flagged_lines,max_flagged_lines
+gap,100,3.88,1,13
+control,50,3.66,1,11

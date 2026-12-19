@@ -1,0 +1,9 @@
+removed_parameter,n_responses,named_responses,share,n_cases,cases_named_both_seeds,cases_named_any_seed
+temperature,20,20,1.0,10,10,10
+time,20,20,1.0,10,10,10
+reagent_amount,20,18,0.9,10,9,9
+solvent_volume,10,10,1.0,5,5,5
+concentration,10,9,0.9,5,4,5
+purification_method,10,9,0.9,5,4,5
+workup_condition,10,5,0.5,5,2,3
+all,100,91,0.91,50,44,47
