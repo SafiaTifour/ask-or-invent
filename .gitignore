@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+data/prepared/_archive/
+outputs/reports/prepare_log.txt
+
+# kept out of this repository
+literature/
+manuscript/
+COLLABORATOR_BRIEF.md
+COLLABORATOR_BRIEF.html
+PROJECT_TASKS.md
